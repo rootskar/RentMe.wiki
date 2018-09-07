@@ -1,1 +1,1 @@
-Welcome to the RentMe wiki!
+[Projektiplaan](/projektiplaan)
