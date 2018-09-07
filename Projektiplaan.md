@@ -15,79 +15,134 @@ Frontendis otsustasime kasutada HTML, CSS, Bootstrap, JQuery ja vajadusel muud.
 Andmebaasiks valisime PostgreSQL-i.
 
 
-## 1. etapp 9p
+## 1. etapp (Oodatud punktid: 9p)
 1.10 Rakenduse koodirepositooriumi ülesseadmine 1p
 
 2.10 Prototüüp 3p
 
 3.6 Projektiplaan 5p
 
-## 2. etapp 39.8p
+## 2. etapp (Oodatud punktid: 40p)
 (X)HTML kehtivus 2p
+
 CSS kehtivus 2p
+
 Veebilehitsejate tugi 1p
+
 Aknasuuruste tugi 1p
+
 Kujundus, sisu ja loogika on eraldatud 2p
+
 Heade praktikate järgimine 3p
+
 Rakenduse ülesseadmine testkeskkonda 5p
+
 3.1 Andmete salvestamine andmebaasi 1.4p
+
 3.2 Andmebaasi andmete esitamine (sh. JOIN lause) 1.4p
+
 3.3 Agregeeritud andmete esitamine 1.4p
-3.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 1.4p
+
+3.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja teg
+evustele 1.4p
 3.5 Leheosade hilisem laadimine 1.4p
+
 3.9 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 1.4p
+
 3.10 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili 1.4p
+
 3.11 Automaatteavitus 1.4p
+
 4.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) 4.2p
+
 4.4 AJAX kasutamine 4.2p
+
 4.8 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 4.2p
 
-## 3. etapp 31.4p
+## 3. etapp (Oodatud punktid: 32p)
+
 (X)HTML kehtivus 2p
+
 CSS kehtivus 2p
+
 Veebilehitsejate tugi 1p
+
 Aknasuuruste tugi 1p
+
 Kujundus, sisu ja loogika on eraldatud 2p
+
 Heade praktikate järgimine 3p
+
 3.6 interaktiivne ehk rakendusesisene abiinfo 1.2p
+
 3.7 AJAX viited (bookmarks) 1.2p
+
 4.1 Andmete surumine (st. data push) 3.6p
+
 4.5 Veebilehel sisu esitamine kaardil 3.6
+
 4.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 3.6p
+
 5.2 Külaliste statistika kogumine 7.2p
 
-## 4. etapp 14p
+## 4. etapp (Oodatud punktid: 14p)
 (X)HTML kehtivus 2p
+
 CSS kehtivus 2p
+
 Veebilehitsejate tugi 1p
+
 Aknasuuruste tugi 1p
+
 Kujundus, sisu ja loogika on eraldatud 2p
+
 Heade praktikate järgimine 3p
+
 4.7 mitmekeelne kasutajaliides 3p
 
 ## 5. etapp 17p
 (X)HTML kehtivus 2p
+
 CSS kehtivus 2p
+
 Veebilehitsejate tugi 1p
+
 Aknasuuruste tugi 1p
+
 Kujundus, sisu ja loogika on eraldatud 2p
+
 Heade praktikate järgimine 3p
+
 6.1 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) 6p
 
-## 6. etapp 23p
+## 6. etapp (Oodatud punktid: 20p)
+
 (X)HTML kehtivus 2p
+
 CSS kehtivus 2p
+
 Veebilehitsejate tugi 1p
+
 Aknasuuruste tugi 1p
+
 Kujundus, sisu ja loogika on eraldatud 2p
+
 Heade praktikate järgimine 3p
+
 6.2 Automaattestid (tähtajaline, 6. etapp) 6p
+
 6.3 Jõudlustestid (tähtajaline, 6. etapp) 6p
 
-## 7. etapp 11p
+## 7. etapp (Oodatud punktid: 11p)
+
 (X)HTML kehtivus 2p
+
 CSS kehtivus 2p
+
 Veebilehitsejate tugi 1p
+
 Aknasuuruste tugi 1p
+
 Heade praktikate järgimine 3p
+
 Kujundus, sisu ja loogika on eraldatud 2p
