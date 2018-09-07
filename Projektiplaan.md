@@ -17,7 +17,9 @@ Andmebaasiks valisime PostgreSQL-i.
 
 ## 1. etapp 9p
 1.10 Rakenduse koodirepositooriumi ülesseadmine 1p
+
 2.10 Prototüüp 3p
+
 3.6 Projektiplaan 5p
 
 ## 2. etapp 39.8p
