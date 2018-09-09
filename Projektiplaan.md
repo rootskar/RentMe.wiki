@@ -1,6 +1,6 @@
 # Tiimi Jaotus
 
-Karel Roots
+Karel Roots - Backend
 
 Kim Kitsik
 
