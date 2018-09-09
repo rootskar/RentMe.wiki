@@ -15,14 +15,14 @@ Frontendis otsustasime kasutada HTML, CSS, Bootstrap, JQuery ja vajadusel muud.
 Andmebaasiks valisime PostgreSQL-i.
 
 
-## 1. etapp (Oodatud punktid: 9p)
+## 1. etapp (oodatud punktid: 9p)
 1.10 Rakenduse koodirepositooriumi ülesseadmine 1p
 
 2.10 Prototüüp 3p
 
 3.6 Projektiplaan 5p
 
-## 2. etapp (Oodatud punktid: 40p)
+## 2. etapp (oodatud punktid: 40p)
 (X)HTML kehtivus 2p
 
 CSS kehtivus 2p
@@ -59,7 +59,7 @@ evustele 1.4p
 
 4.8 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 4.2p
 
-## 3. etapp (Oodatud punktid: 32p)
+## 3. etapp (oodatud punktid: 32p)
 
 (X)HTML kehtivus 2p
 
