@@ -1,3 +1,3 @@
 # Sisukord
 
-## [Projektiplaan](/projektiplaan)
+## [Projektiplaan](https://github.com/karelroots/RentMe/wiki/Projektiplaan)
