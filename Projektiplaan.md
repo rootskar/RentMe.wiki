@@ -129,7 +129,7 @@ Heade praktikate järgimine 3p
 
 Funktsionaalsuse järgmine 20% 1p
 
-6.1 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) 6p
+6.1 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed) (tähtajaline, 6. etapp) 6p
 
 ## 6. etapp (oodatud punktid: 26p)
 
