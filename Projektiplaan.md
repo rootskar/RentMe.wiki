@@ -153,7 +153,7 @@ Funktsionaalsuse viimane 20% 1p
 
 6.3 Jõudlustestid (tähtajaline, 6. etapp) 6p
 
-## 7. etapp (Oodatud punktid: 13p)
+## 7. etapp (oodatud punktid: 13p)
 
 (X)HTML kehtivus 2p
 
