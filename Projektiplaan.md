@@ -1,6 +1,6 @@
 # Tiimi Jaotus
 
-Karel Roots - Backend
+Karel Roots - Backend, Andmebaas
 
 Kim Kitsik
 
