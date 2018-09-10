@@ -22,7 +22,7 @@ Andmebaasiks valisime PostgreSQL-i.
 
 3.6 Projektiplaan 5p
 
-## 2. etapp (oodatud punktid: 33p)
+## 2. etapp (oodatud punktid: 35p)
 (X)HTML kehtivus 2p
 
 CSS kehtivus 2p
@@ -32,6 +32,8 @@ Veebilehitsejate tugi 1p
 Aknasuuruste tugi 1p
 
 Kujundus, sisu ja loogika on eraldatud 2p
+
+Vastavus WCAG 2.0 standardile 2p
 
 Heade praktikate järgimine 3p
 
@@ -59,7 +61,7 @@ Funktsionaalsuse esimene 20% 1p
 
 4.8 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 3p
 
-## 3. etapp (oodatud punktid: 29p)
+## 3. etapp (oodatud punktid: 31p)
 
 (X)HTML kehtivus 2p
 
@@ -70,6 +72,8 @@ Veebilehitsejate tugi 1p
 Aknasuuruste tugi 1p
 
 Kujundus, sisu ja loogika on eraldatud 2p
+
+Vastavus WCAG 2.0 standardile 2p
 
 Heade praktikate järgimine 3p
 
@@ -89,7 +93,7 @@ Funktsionaalsuse järgmine 20% 1p
 
 5.2 Külaliste statistika kogumine 6p
 
-## 4. etapp (oodatud punktid: 15p)
+## 4. etapp (oodatud punktid: 17p)
 (X)HTML kehtivus 2p
 
 CSS kehtivus 2p
@@ -99,6 +103,8 @@ Veebilehitsejate tugi 1p
 Aknasuuruste tugi 1p
 
 Kujundus, sisu ja loogika on eraldatud 2p
+
+Vastavus WCAG 2.0 standardile 2p
 
 Heade praktikate järgimine 3p
 
@@ -106,7 +112,7 @@ Funktsionaalsuse järgmine 20% 1p
 
 4.7 mitmekeelne kasutajaliides 3p
 
-## 5. etapp (oodatud punktid: 18p)
+## 5. etapp (oodatud punktid: 20p)
 (X)HTML kehtivus 2p
 
 CSS kehtivus 2p
@@ -116,6 +122,8 @@ Veebilehitsejate tugi 1p
 Aknasuuruste tugi 1p
 
 Kujundus, sisu ja loogika on eraldatud 2p
+
+Vastavus WCAG 2.0 standardile 2p
 
 Heade praktikate järgimine 3p
 
@@ -123,7 +131,7 @@ Funktsionaalsuse järgmine 20% 1p
 
 6.1 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) 6p
 
-## 6. etapp (oodatud punktid: 24p)
+## 6. etapp (oodatud punktid: 26p)
 
 (X)HTML kehtivus 2p
 
@@ -134,6 +142,8 @@ Veebilehitsejate tugi 1p
 Aknasuuruste tugi 1p
 
 Kujundus, sisu ja loogika on eraldatud 2p
+
+Vastavus WCAG 2.0 standardile 2p
 
 Heade praktikate järgimine 3p
 
@@ -143,7 +153,7 @@ Funktsionaalsuse viimane 20% 1p
 
 6.3 Jõudlustestid (tähtajaline, 6. etapp) 6p
 
-## 7. etapp (Oodatud punktid: 11p)
+## 7. etapp (Oodatud punktid: 13p)
 
 (X)HTML kehtivus 2p
 
@@ -153,6 +163,10 @@ Veebilehitsejate tugi 1p
 
 Aknasuuruste tugi 1p
 
+Kujundus, sisu ja loogika on eraldatud 2p
+
+Vastavus WCAG 2.0 standardile 2p
+
 Heade praktikate järgimine 3p
 
-Kujundus, sisu ja loogika on eraldatud 2p
+## Oodatud punktid kokku: 151p
