@@ -2,16 +2,16 @@
 
 ![Esileht/login](https://i.imgur.com/k6kORvP.png)
 
-![Kasutaja registreerimine](https://imgur.com/bz98Bxn)
+![Kasutaja registreerimine](https://i.imgur.com/bz98Bxn.png)
 
-![Kasutaja profiil](https://imgur.com/xCbCUP2)
+![Kasutaja profiil](https://i.imgur.com/xCbCUP2.png)
 
-![Kuulutuste otsing](https://imgur.com/aYBO2BG)
+![Kuulutuste otsing](https://i.imgur.com/aYBO2BG.png)
 
-![Kasutaja pakkumised](https://imgur.com/DLHWVag)
+![Kasutaja pakkumised](https://i.imgur.com/DLHWVag.png)
 
-![https://imgur.com/o9VpYyZ](Kasutaja soovid)
+![Kasutaja soovid](https://imgur.com/o9VpYyZ.png)
 
-![Lisa pakkumine](https://imgur.com/BJhU2a2)
+![Lisa pakkumine](https://i.imgur.com/BJhU2a2.png)
 
-![Lisa soov](https://imgur.com/3i7Espl)
+![Lisa soov](https://i.imgur.com/3i7Espl.png)
