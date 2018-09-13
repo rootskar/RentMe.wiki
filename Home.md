@@ -1,6 +1,6 @@
 # Kirjeldus
 
-Veebirakendus, mis võimaldaks erinevate esemete rentimist keskkonna kasutajate vahel.
+Veebirakendus, mis võimaldab erinevate esemete rentimist keskkonna kasutajate vahel.
 
 # Sisukord
 
