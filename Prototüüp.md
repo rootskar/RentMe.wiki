@@ -1,6 +1,6 @@
 # Prototüüp
 
-![Esileht/login](https://i.imgur.com/k6kORvP.png)
+[[https://i.imgur.com/k6kORvP.png|alt=Esileht/login]]
 _Esileht ja login liides_
 
 ![Kasutaja registreerimine](https://i.imgur.com/bz98Bxn.png)
