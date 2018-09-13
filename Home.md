@@ -1,3 +1,7 @@
+# Kirjeldus
+
+Veebirakendus, mis võimaldaks erinevate esemete rentimist keskkonna kasutajate vahel.
+
 # Sisukord
 
 ## [Projektiplaan](https://github.com/karelroots/RentMe/wiki/Projektiplaan)
