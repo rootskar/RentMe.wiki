@@ -1,6 +1,6 @@
 # Prototüüp
 
-![Esileht/login](https://imgur.com/k6kORvP)
+![Esileht/login](https://i.imgur.com/k6kORvP.png)
 
 ![Kasutaja registreerimine](https://imgur.com/bz98Bxn)
 
