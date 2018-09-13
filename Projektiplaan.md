@@ -1,10 +1,10 @@
 # Tiimi Jaotus
 
-Karel Roots - Backend, Andmebaas
+Karel Roots - Backend ja andmebaas
 
-Kim Kitsik
+Kim Kitsik - Front ja natuke kõike
 
-Taavet Simo
+Taavet Simo - Front ja backend
 
 # Kasutatud Tehnoloogiad
 
