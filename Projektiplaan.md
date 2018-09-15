@@ -22,7 +22,7 @@ Andmebaasiks valisime PostgreSQL-i.
 
 3.6 Projektiplaan 5p
 
-## 2. etapp (oodatud punktid: 35p)
+## 2. etapp (oodatud punktid: 33p)
 (X)HTML kehtivus 2p
 
 CSS kehtivus 2p
@@ -47,10 +47,6 @@ Funktsionaalsuse esimene 20% 1p
 
 3.3 Agregeeritud andmete esitamine 1p
 
-3.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 1p
-
-3.5 Leheosade hilisem laadimine 1p
-
 3.9 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 1p
 
 3.10 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili 1p
@@ -61,7 +57,7 @@ Funktsionaalsuse esimene 20% 1p
 
 4.8 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 3p
 
-## 3. etapp (oodatud punktid: 31p)
+## 3. etapp (oodatud punktid: 33p)
 
 (X)HTML kehtivus 2p
 
@@ -78,6 +74,10 @@ Vastavus WCAG 2.0 standardile 2p
 Heade praktikate järgimine 3p
 
 Funktsionaalsuse järgmine 20% 1p
+
+3.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 1p
+
+3.5 Leheosade hilisem laadimine 1p
 
 3.6 interaktiivne ehk rakendusesisene abiinfo 1p
 
