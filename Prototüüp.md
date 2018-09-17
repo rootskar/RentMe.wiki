@@ -1,6 +1,6 @@
 # [Prototüübi album](https://imgur.com/a/GO9NFa7)
 
-### 0 Sisse Logimine
+#### 0 Sisse Logimine
 [![Kasutaja registreerimine](https://i.imgur.com/k6kORvP.png)](https://i.imgur.com/k6kORvP.png)
 _,,Logi sisse ” nupp viib lehele 3 Otsing. ,, Registreeri” nupp viib lehele 1 Registreerimine. Paremal üleval
 peaks olema ka keele valimise nupp._
