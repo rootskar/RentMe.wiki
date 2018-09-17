@@ -28,7 +28,7 @@ _Valitud kuulutuse vaade ja selle rentimine_
 [![Kasutaja pakkumised](https://i.imgur.com/DLHWVag.png)](https://i.imgur.com/DLHWVag.png)
 _Kasutaja loodud pakkumiste vaade. Kõik töötab samaselt lehele 3 Otsing. Lisa pakkumine nupp viib lehele 4.1 Pakkumise esitamine. Lehe keskel näeb kasutaja enda poolt lisatud pakkumisi ja nendega seonduvat infot._
 
-#### 4.1 Pakkumiste lisamine
+#### 4.1 Pakkumiste Lisamine
 [![Lisa pakkumine](https://i.imgur.com/BJhU2a2.png)](https://i.imgur.com/BJhU2a2.png)
 _Kasutaja pakkumise lisamine. Nupp ,, Postita ” postitab uue pakkumise, mida teised kasutajad saavad vaadata. Info väljad on täidetavad ja saab lisada pildi. _
 
