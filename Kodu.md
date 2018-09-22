@@ -6,4 +6,5 @@ Veebirakendus, mis võimaldab erinevate esemete rentimist keskkonna kasutajate v
 
 ## [Projektiplaan](https://github.com/karelroots/RentMe/wiki/Projektiplaan)
 ## [Prototüüp](https://github.com/karelroots/RentMe/wiki/Prototüüp)
+## [Testkeskkond](http://104.248.134.36:8080/)
 ## [Projekti progress](https://github.com/karelroots/RentMe/projects/1)
